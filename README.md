@@ -5,8 +5,7 @@
 - beyond professional projects, I am passionated about:
   - :telescope: astronomy
   - :art: art and literature
-  - :video_game: games
-  - :green_salad: cooking
+  - :video_game: games and geek culture
 
 ### 🛠️ tools
 
